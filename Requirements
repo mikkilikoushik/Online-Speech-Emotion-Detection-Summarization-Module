@@ -1,0 +1,86 @@
+📦 Requirements
+System Requirements
+
+Python 3.8 or above
+
+Working microphone
+
+Internet connection (for Google STT & translation)
+
+OS: Windows / Linux / macOS
+
+🧩 Python Libraries Required
+Library	Purpose
+speechrecognition	     -      Speech-to-text
+pyaudio	               -      Microphone access
+langdetect	           -      Language detection
+translate	             -      Text translation
+transformers	         -      Text summarization
+torch	                 -      Backend for transformers
+🔧 Installation Commands
+1️⃣ Upgrade pip (recommended)
+python -m pip install --upgrade pip
+
+2️⃣ Install required libraries
+pip install SpeechRecognition
+pip install langdetect
+pip install translate
+pip install transformers
+pip install torch
+
+3️⃣ Install PyAudio (IMPORTANT)
+🔹 Windows
+pip install pyaudio
+
+
+If it fails:
+
+Download .whl from https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+Then run:
+
+pip install PyAudio-<version>.whl
+
+🔹 Linux
+sudo apt install portaudio19-dev
+pip install pyaudio
+
+🔹 macOS
+brew install portaudio
+pip install pyaudio
+
+▶️ Usage / How to Run
+1️⃣ Clone the repository
+git clone <your-repo-url>
+cd <project-folder>
+
+2️⃣ Run the program
+python main.py
+
+3️⃣ Speak into the microphone
+
+The system records up to 3 minutes
+
+Ambient noise is calibrated for 0.5 seconds
+
+Outputs:
+
+Transcribed text
+
+Detected language
+
+English translation
+
+Emotion label
+
+Cost estimate
+
+Summary (if text is long)
+
+📌 Notes
+
+Best results in a quiet room
+
+Long audio is time-bounded to avoid STT failure
+
+Emotion detection is rule-based, not ML-based
